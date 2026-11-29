@@ -192,7 +192,54 @@ title: DAM
 - [ガンダーラ](intent://reserve/?reqno=139501#Intent;scheme=denmoku;end) [+2] / 映像DAMあり / 知ってるやつ=原+2,ダイゴ原
 
 # タスク
-- [ドラゴン・ロード](intent://navigation?naviGrpId=39099&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 歌う
+
+## 仮面ライダー
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=仮面ライダー) / [#目次](#目次)
+
+## スーパー戦隊
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=スーパー戦隊) / [#目次](#目次) / [ナレ](https://dic.pixiv.net/a/オープニングナレーション%28スーパー戦隊%29#h3_11)
+
+## ウルトラマン
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=ウルトラマン) / [#目次](#目次)
+
+## ヒーロー
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=ヒーロー) / [#目次](#目次)
+
+## 新海監督
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=新海監督) / [#目次](#目次) / [時間](https://yuusuke20030902.github.io/karaoke/text#新海監督時間)
+
+## 進撃の巨人
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=進撃の巨人) / [#目次](#目次)
+
+## けものフレンズ
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=けものフレンズ) / [#目次](#目次) / キー下げよう、一番終わった時点で判断、楽しく歌おう
+
+## ウマ娘
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=ウマ娘) / [#目次](#目次)
+
+## ONE PIECE
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=ONE%20PIECE) / [#目次](#目次) / [歴代](https://dic.pixiv.net/a/アニワン#h3_4)
+
+## ドラえもん
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=ドラえもん) / [#目次](#目次)
+
+## アニメ
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=アニメ) / [#目次](#目次)
+
+## 東方
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=東方) / [#目次](#目次)
+
+## ボカロ
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=ボカロ) / [#目次](#目次)
+
+## ホロライブ
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=ホロライブ) / [#目次](#目次)
+
+## ニコニコ
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=ニコニコ) / [#目次](#目次)
+
+## 一般
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=一般) / [#目次](#目次)
 
 # 曲一覧
 
