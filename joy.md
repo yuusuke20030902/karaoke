@@ -17,11 +17,13 @@ title: JOY
 - [#ウマ娘](#ウマ娘)
 - [#ONE PIECE](#one-piece)
 - [#ドラえもん](#ドラえもん)
+- [#ドラゴンボール](#ドラゴンボール)
+- [#ポケモン](#ポケモン)
 - [#アニメ](#アニメ)
 - [#東方](#東方)
-- [#ボカロ](#ボカロ)
-- [#ホロライブ](#ホロライブ)
+- [#オタク](#オタク)
 - [#ニコニコ](#ニコニコ)
+- [#アーティスト](#アーティスト)
 - [#一般](#一般)
 
 # JOY限定
@@ -69,7 +71,7 @@ title: JOY
 - [月光](intent://navigation?naviGrpId=573173&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 曲JOYのみ
 - [最高潮☆JUMPING!](intent://navigation?naviGrpId=1020460&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 曲JOYのみ
 - [ひとりごつ](intent://navigation?naviGrpId=932173&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 歌詞むずい
-  - [サビカラ](intent://navigation?naviGrpId=1215277&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 38秒
+  - [サビカラ](intent://navigation?naviGrpId=1215277&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3?] / 曲JOYのみ / 38秒
 - [チルノのパーフェクトさんすう教室](intent://navigation?naviGrpId=130953&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像なし
   - [Short.ver](intent://navigation?naviGrpId=126354&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
 - [ウーニャカ](intent://navigation?naviGrpId=1146151&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5] / 曲JOYのみ
@@ -92,21 +94,21 @@ title: JOY
 - [Wake up!](intent://navigation?naviGrpId=1092945&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOY X1･DAM
 - [Hope](intent://navigation?naviGrpId=651530&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOY X1･DAM
 - [Dear sunrise](intent://navigation?naviGrpId=1016734&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像JOYのみ
+- [WE GOTTA POWER](intent://navigation?naviGrpId=8657&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOY X1･DAM
+- [Dragon Soul](intent://navigation?naviGrpId=131069&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像JOYのみ
 - [キミがいれば](intent://navigation?naviGrpId=35564&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像JOYのみ / [ナレ](https://yuusuke20030902.github.io/karaoke/text#コナン) / コナンは-4
 - [勇者](intent://navigation?naviGrpId=990758&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
 - [立ち上がリーヨ](intent://navigation?naviGrpId=125323&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ
 - [ブルーバード](intent://navigation?naviGrpId=118932&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像JOYのみ
 - [シュガーソングとビターステップ](intent://navigation?naviGrpId=420975&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像JOYのみ / まさるふわちゃん
 - [フリージア](intent://navigation?naviGrpId=604848&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOY･DAM WAO / 歌う
-- [WE GOTTA POWER](intent://navigation?naviGrpId=8657&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOY X1･DAM
-- [Dragon Soul](intent://navigation?naviGrpId=131069&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像JOYのみ
 - [IRIS OUT](intent://navigation?naviGrpId=1122881&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOY･DAM Ai
-- [ラグトレイン](intent://navigation?naviGrpId=849126&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
-- [目撃！テト31世](intent://navigation?naviGrpId=1151390&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
 - [守護ってルーナイト](intent://navigation?naviGrpId=1166887&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+4] / 映像JOYのみ
 - [I I I](intent://navigation?naviGrpId=1036069&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 映像両方 / [歌詞](https://yuusuke20030902.github.io/karaoke/text#iiiアイアイアイ)
-  - [Sena x Justen Cover](intent://navigation?naviGrpId=1126151&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
+  - [Sena x Justen Cover](intent://navigation?naviGrpId=1126151&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ
 - [お返事まだカナ？おじさん構文！](intent://navigation?naviGrpId=1115375&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ
+- [ラグトレイン](intent://navigation?naviGrpId=849126&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
+- [目撃！テト31世](intent://navigation?naviGrpId=1151390&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
 - [ミュージック・アワー](intent://navigation?naviGrpId=25816&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像JOYのみ
 - [愛 スクリ～ム！](intent://navigation?naviGrpId=1071868&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
 - [正解](intent://navigation?naviGrpId=1013899&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ / うろ覚え
@@ -119,13 +121,13 @@ title: JOY
 - [青い果実](intent://navigation?naviGrpId=59954&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAM WAOあり / 歌う
 - [何でも言うことを聞いてくれるフェネック](intent://navigation?naviGrpId=715183&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 歌う
 - [YUME日和](intent://navigation?naviGrpId=27966&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMのみ / 歌う
+- [タイプ:ワイルド](intent://navigation?naviGrpId=20447&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 歌う
+- [ベストウイッシュ!](intent://navigation?naviGrpId=158418&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 聴く
+- [やじるしになって!](intent://navigation?naviGrpId=231506&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 歌う
 - [コネクト](intent://navigation?naviGrpId=160892&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4?] / 映像両方 / 歌う
 - [翔べ! ガンダム](intent://navigation?naviGrpId=7807&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / 歌う
 - [フリージア](intent://navigation?naviGrpId=604848&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOY･DAM WAO / 歌う
 - [RAGE OF DUST](intent://navigation?naviGrpId=593904&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / 聴く
-- [タイプ:ワイルド](intent://navigation?naviGrpId=20447&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 歌う
-- [ベストウイッシュ!](intent://navigation?naviGrpId=158418&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 聴く
-- [やじるしになって!](intent://navigation?naviGrpId=231506&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 歌う
 - [Let It Go～ありのままで～](intent://navigation?naviGrpId=405267&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 歌う
 - [とびら開けて](intent://navigation?naviGrpId=405307&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 歌う
 - [テトリス](intent://navigation?naviGrpId=1075484&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / 聴く
@@ -188,7 +190,7 @@ title: JOY
 
 **カブト** / [検索](https://www.joysound.com/web/search/cross?keyword=カブト)
 - [NEXT LEVEL](intent://navigation?naviGrpId=37595&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像両方 / tofu-4サビ-6
-  - [Pass the tofu Version](intent://navigation?naviGrpId=1211589&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
+  - [Pass the tofu Version](intent://navigation?naviGrpId=1211589&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 - [FULL FORCE](intent://navigation?naviGrpId=80563&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
 - [LORD OF THE SPEED](intent://navigation?naviGrpId=93373&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
 
@@ -501,8 +503,8 @@ title: JOY
   - [Movie edit](intent://navigation?naviGrpId=773666&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 2:37
 - [愛にできることはまだあるかい](intent://navigation?naviGrpId=764966&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 6:55,テンポ+1、君がくれた勇気まで静か
 - [グランドエスケープ](intent://navigation?naviGrpId=903734&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 3:09,これはRAD,RAD=三浦-4
-  - [feat.三浦透子](intent://navigation?naviGrpId=805314&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 5:40
-  - [(Movie edit) feat.三浦透子](intent://navigation?naviGrpId=773667&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 5:38
+  - [feat.三浦透子](intent://navigation?naviGrpId=805314&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 5:40
+  - [(Movie edit) feat.三浦透子](intent://navigation?naviGrpId=773667&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 5:38
 - [大丈夫](intent://navigation?naviGrpId=805315&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAMのみ / 5:36
   - [Movie edit](intent://navigation?naviGrpId=773668&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 4:19
 
@@ -720,6 +722,36 @@ title: JOY
 - [虹](intent://navigation?naviGrpId=856017&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAMのみ
 - [ドラえもんのうた](intent://navigation?naviGrpId=7750&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 映像DAMのみ
 
+## ドラゴンボール
+ / [検索](https://www.joysound.com/web/search/cross?keyword=ドラゴンボール) / [#目次](#目次)
+- [魔訶不思議アドベンチャー!](intent://navigation?naviGrpId=7690&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
+- [CHA-LA HEAD-CHA-LA](intent://navigation?naviGrpId=7770&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
+  - [FLOW](intent://navigation?naviGrpId=250983&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
+- [WE GOTTA POWER](intent://navigation?naviGrpId=8657&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOY X1･DAM
+- [僕達は天使だった](intent://navigation?naviGrpId=8658&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [原] / 映像DAMあり
+- [DAN DAN 心魅かれてく](intent://navigation?naviGrpId=1087116&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像両方
+- [Yeah! Break! Care! Break!](intent://navigation?naviGrpId=132875&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
+- [空・前・絶・後](intent://navigation?naviGrpId=407045&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
+- [Dragon Soul](intent://navigation?naviGrpId=131069&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像JOYのみ
+- [超絶☆ダイナミック](intent://navigation?naviGrpId=491750&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像両方
+- [HERO ～希望の歌～](intent://navigation?naviGrpId=250982&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3]
+- [限界突破×サバイバー](intent://navigation?naviGrpId=613300&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-1] / 映像両方
+- [究極の聖戦](intent://navigation?naviGrpId=679535&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3]
+- [Blizzard](intent://navigation?naviGrpId=717400&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
+
+## ポケモン
+ / [検索](https://www.joysound.com/web/search/cross?keyword=ポケモン) / [#目次](#目次)
+- [めざせポケモンマスター](intent://navigation?naviGrpId=16417&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像両方
+- [OK!](intent://navigation?naviGrpId=23188&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方
+- [タイプ:ワイルド](intent://navigation?naviGrpId=20447&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 歌う
+- [ベストウイッシュ!](intent://navigation?naviGrpId=158418&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 聴く
+- [やじるしになって!](intent://navigation?naviGrpId=231506&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 歌う
+- [V](intent://navigation?naviGrpId=301464&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAMのみ
+- [ゲッタバンバン](intent://navigation?naviGrpId=420504&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像なし
+- [XY&Z](intent://navigation?naviGrpId=547624&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5,-4?] / 映像DAMのみ
+- [1・2・3](intent://navigation?naviGrpId=799706&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 映像DAMのみ / DAMハモリはデュエット採点、ゆーいち
+- [アカシア](intent://navigation?naviGrpId=855022&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像DAMあり
+
 ## アニメ
  / [検索](https://www.joysound.com/web/search/cross?keyword=アニメ) / [#目次](#目次)
 - [残酷な天使のテーゼ](intent://navigation?naviGrpId=9629&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3?] / 映像両方
@@ -742,28 +774,12 @@ title: JOY
 - [Butter-Fly](intent://navigation?naviGrpId=20237&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
 - [コネクト](intent://navigation?naviGrpId=160892&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4?] / 映像両方 / 歌う
 
-**ドラゴンボール** / [検索](https://www.joysound.com/web/search/cross?keyword=ドラゴンボール)
+**ガンダム** / [検索](https://www.joysound.com/web/search/cross?keyword=ガンダム)
 - [翔べ! ガンダム](intent://navigation?naviGrpId=7807&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / 歌う
 - [ココロオドル](intent://navigation?naviGrpId=21274&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像両方
 - [フリージア](intent://navigation?naviGrpId=604848&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOY･DAM WAO / 歌う
 - [RAGE OF DUST](intent://navigation?naviGrpId=593904&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / 聴く
 - [祝福](intent://navigation?naviGrpId=945949&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [(+1)] / 映像両方
-
-**ドラゴンボール** / [検索](https://www.joysound.com/web/search/cross?keyword=ドラゴンボール)
-- [魔訶不思議アドベンチャー!](intent://navigation?naviGrpId=7690&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
-- [CHA-LA HEAD-CHA-LA](intent://navigation?naviGrpId=7770&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
-  - [FLOW](intent://navigation?naviGrpId=250983&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
-- [WE GOTTA POWER](intent://navigation?naviGrpId=8657&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOY X1･DAM
-- [僕達は天使だった](intent://navigation?naviGrpId=8658&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [原] / 映像DAMあり
-- [DAN DAN 心魅かれてく](intent://navigation?naviGrpId=1087116&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像両方
-- [Yeah! Break! Care! Break!](intent://navigation?naviGrpId=132875&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
-- [空・前・絶・後](intent://navigation?naviGrpId=407045&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
-- [Dragon Soul](intent://navigation?naviGrpId=131069&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像JOYのみ
-- [超絶☆ダイナミック](intent://navigation?naviGrpId=491750&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像両方
-- [HERO ～希望の歌～](intent://navigation?naviGrpId=250982&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3]
-- [限界突破×サバイバー](intent://navigation?naviGrpId=613300&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-1] / 映像両方
-- [究極の聖戦](intent://navigation?naviGrpId=679535&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3]
-- [Blizzard](intent://navigation?naviGrpId=717400&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 
 **プリキュア** / [検索](https://www.joysound.com/web/search/cross?keyword=プリキュア)
 - [DANZEN!ふたりはプリキュア](intent://navigation?naviGrpId=27492&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 映像両方
@@ -780,18 +796,6 @@ title: JOY
 **リコリコ** / [検索](https://www.joysound.com/web/search/cross?keyword=リコリコ)
 - [ALIVE](intent://navigation?naviGrpId=930318&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像両方
 - [花の塔](intent://navigation?naviGrpId=931984&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+5] / 映像両方
-
-**ポケモン** / [検索](https://www.joysound.com/web/search/cross?keyword=ポケモン)
-- [めざせポケモンマスター](intent://navigation?naviGrpId=16417&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像両方
-- [OK!](intent://navigation?naviGrpId=23188&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方
-- [タイプ:ワイルド](intent://navigation?naviGrpId=20447&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 歌う
-- [ベストウイッシュ!](intent://navigation?naviGrpId=158418&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 聴く
-- [やじるしになって!](intent://navigation?naviGrpId=231506&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / 歌う
-- [V](intent://navigation?naviGrpId=301464&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAMのみ
-- [ゲッタバンバン](intent://navigation?naviGrpId=420504&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像なし
-- [XY&Z](intent://navigation?naviGrpId=547624&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5,-4?] / 映像DAMのみ
-- [1・2・3](intent://navigation?naviGrpId=799706&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 映像DAMのみ / DAMハモリはデュエット採点、ゆーいち
-- [アカシア](intent://navigation?naviGrpId=855022&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像DAMあり
 
 **クレしん** / [検索](https://www.joysound.com/web/search/cross?keyword=クレしん)
 - [キミに100パーセント](intent://navigation?naviGrpId=247928&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5]
@@ -824,7 +828,7 @@ title: JOY
 
 **ちいかわ** / [検索](https://www.joysound.com/web/search/cross?keyword=ちいかわ)
 - [ひとりごつ](intent://navigation?naviGrpId=932173&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 歌詞むずい
-  - [サビカラ](intent://navigation?naviGrpId=1215277&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 38秒
+  - [サビカラ](intent://navigation?naviGrpId=1215277&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3?] / 曲JOYのみ / 38秒
 - [くつずれ](intent://navigation?naviGrpId=1197668&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 最初が高いだけ
 - [島のうた](intent://navigation?naviGrpId=1197670&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 - [今日の日はさようなら](intent://navigation?naviGrpId=1143&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
@@ -874,17 +878,10 @@ title: JOY
 - [零れ桜](intent://navigation?naviGrpId=228723&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
 - ~~夜桜に君を隠して~~ / 曲DAMのみ
 
-## ボカロ
- / [検索](https://www.joysound.com/web/search/cross?keyword=ボカロ) / [#目次](#目次)
-- [ラグトレイン](intent://navigation?naviGrpId=849126&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
-- [シャルル](intent://navigation?naviGrpId=605438&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方
-- [グッバイ宣言](intent://navigation?naviGrpId=846013&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
-- [ダダダダ天使](intent://navigation?naviGrpId=705250&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+3,+4?] / 映像DAMあり
-- [目撃！テト31世](intent://navigation?naviGrpId=1151390&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
-- [テトリス](intent://navigation?naviGrpId=1075484&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / 聴く
+## オタク
+ / [検索](https://www.joysound.com/web/search/cross?keyword=オタク) / [#目次](#目次)
 
-## ホロライブ
- / [検索](https://www.joysound.com/web/search/cross?keyword=ホロライブ) / [#目次](#目次)
+**V** / [検索](https://www.joysound.com/web/search/cross?keyword=V)
 - [ビビデバ](intent://navigation?naviGrpId=1031314&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4]
 - [守護ってルーナイト](intent://navigation?naviGrpId=1166887&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+4] / 映像JOYのみ
 - [ウーニャカ](intent://navigation?naviGrpId=1146151&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5] / 曲JOYのみ
@@ -896,7 +893,7 @@ title: JOY
 - [美少女無罪パイレーツ](intent://navigation?naviGrpId=980752&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6,-5?] / 映像両方
 - [Unison](intent://navigation?naviGrpId=910880&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方
 - [I I I](intent://navigation?naviGrpId=1036069&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 映像両方 / [歌詞](https://yuusuke20030902.github.io/karaoke/text#iiiアイアイアイ)
-  - [Sena x Justen Cover](intent://navigation?naviGrpId=1126151&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
+  - [Sena x Justen Cover](intent://navigation?naviGrpId=1126151&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ
 - [I'm Your Treasure Box](intent://navigation?naviGrpId=938006&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像両方
 - [幽霊船戦](intent://navigation?naviGrpId=1053893&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像両方
 - [パイパイ仮面でどうかしらん?](intent://navigation?naviGrpId=1062615&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
@@ -906,6 +903,14 @@ title: JOY
 - [うい麦畑でつかまえて](intent://navigation?naviGrpId=1024327&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
 - [ういこうせん](intent://navigation?naviGrpId=1056414&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 - [お返事まだカナ？おじさん構文！](intent://navigation?naviGrpId=1115375&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ
+
+**ボカロ** / [検索](https://www.joysound.com/web/search/cross?keyword=ボカロ)
+- [ラグトレイン](intent://navigation?naviGrpId=849126&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
+- [シャルル](intent://navigation?naviGrpId=605438&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方
+- [グッバイ宣言](intent://navigation?naviGrpId=846013&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
+- [ダダダダ天使](intent://navigation?naviGrpId=705250&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+3,+4?] / 映像DAMあり
+- [目撃！テト31世](intent://navigation?naviGrpId=1151390&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
+- [テトリス](intent://navigation?naviGrpId=1075484&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / 聴く
 
 ## ニコニコ
  / [検索](https://www.joysound.com/web/search/cross?keyword=ニコニコ) / [#目次](#目次)
@@ -919,8 +924,8 @@ title: JOY
 - [愛のうた](intent://navigation?naviGrpId=21624&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4]
 - [種のうた](intent://navigation?naviGrpId=21295&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4]
 
-## 一般
- / [検索](https://www.joysound.com/web/search/cross?keyword=一般) / [#目次](#目次)
+## アーティスト
+ / [検索](https://www.joysound.com/web/search/cross?keyword=アーティスト) / [#目次](#目次)
 
 **嵐** / [検索](https://www.joysound.com/web/search/cross?keyword=嵐)
 - [Happiness](intent://navigation?naviGrpId=107840&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
@@ -973,6 +978,9 @@ title: JOY
 **あいみょん** / [検索](https://www.joysound.com/web/search/cross?keyword=あいみょん)
 - [マリーゴールド](intent://navigation?naviGrpId=696651&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像両方
 - [君はロックを聴かない](intent://navigation?naviGrpId=637674&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / ひでふわちゃん
+
+## 一般
+ / [検索](https://www.joysound.com/web/search/cross?keyword=一般) / [#目次](#目次)
 
 **往年** / [検索](https://www.joysound.com/web/search/cross?keyword=往年)
 - [ロマンスの神様](intent://navigation?naviGrpId=3203&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+4] / 映像両方
