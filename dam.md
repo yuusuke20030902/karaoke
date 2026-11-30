@@ -27,57 +27,29 @@ title: JOY
 - [#一般](#一般)
 
 # タスク
-
-## スーパー戦隊
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=スーパー戦隊) / [#目次](#目次) / [ナレ](https://dic.pixiv.net/a/オープニングナレーション%28スーパー戦隊%29#h3_11)
-
-## ウルトラマン
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=ウルトラマン) / [#目次](#目次)
-
-## ヒーロー
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=ヒーロー) / [#目次](#目次)
-
-## 新海監督
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=新海監督) / [#目次](#目次) / [時間](https://yuusuke20030902.github.io/karaoke/text#新海監督時間)
-
-## 進撃の巨人
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=進撃の巨人) / [#目次](#目次)
-
-## けものフレンズ
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=けものフレンズ) / [#目次](#目次) / キー下げよう、一番終わった時点で判断、楽しく歌おう
-
-## ウマ娘
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=ウマ娘) / [#目次](#目次)
-
-## ONE PIECE
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=ONE%20PIECE) / [#目次](#目次) / [歴代](https://dic.pixiv.net/a/アニワン#h3_4)
-
-## ドラえもん
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=ドラえもん) / [#目次](#目次)
-
-## ドラゴンボール
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=ドラゴンボール) / [#目次](#目次)
-
-## ポケモン
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=ポケモン) / [#目次](#目次)
-
-## アニメ
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=アニメ) / [#目次](#目次)
-
-## 東方
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=東方) / [#目次](#目次)
-
-## オタク
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=オタク) / [#目次](#目次)
-
-## ニコニコ
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=ニコニコ) / [#目次](#目次)
-
-## アーティスト
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=アーティスト) / [#目次](#目次)
-
-## 一般
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=一般) / [#目次](#目次)
+- [ドラゴン・ロード](intent://reserve/?reqno=336912#Intent;scheme=denmoku;end) / 歌う
+- [EAT,KILL ALL](intent://reserve/?reqno=656639#Intent;scheme=denmoku;end) / 聴く
+- [PLAY BACK](intent://reserve/?reqno=148755#Intent;scheme=denmoku;end) [-3] / 映像両方 / 歌う
+- [LOVE IS THE STRONGEST](intent://reserve/?reqno=142821#Intent;scheme=denmoku;end) [-6] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#超宇宙刑事ギャバンインフィニティ) / 歌う
+- [青い果実](intent://reserve/?reqno=707605#Intent;scheme=denmoku;end) / 映像DAM WAOあり / 歌う
+- [何でも言うことを聞いてくれるフェネック](intent://reserve/?reqno=444718#Intent;scheme=denmoku;end) / 歌う
+- [YUME日和](intent://reserve/?reqno=740972#Intent;scheme=denmoku;end) / 映像DAMのみ / 歌う
+- [タイプ:ワイルド](intent://reserve/?reqno=533704#Intent;scheme=denmoku;end) / 映像DAMあり / 歌う
+- [ベストウイッシュ!](intent://reserve/?reqno=533724#Intent;scheme=denmoku;end) / 映像DAMあり / 聴く
+- [やじるしになって!](intent://reserve/?reqno=533728#Intent;scheme=denmoku;end) / 映像DAMあり / 歌う
+- [コネクト](intent://reserve/?reqno=404906#Intent;scheme=denmoku;end) [-4?] / 映像両方 / 歌う
+- [翔べ! ガンダム](intent://reserve/?reqno=285301#Intent;scheme=denmoku;end) / 映像両方 / 歌う
+- [フリージア](intent://reserve/?reqno=503105#Intent;scheme=denmoku;end) / 映像JOY･DAM WAO / 歌う
+- [RAGE OF DUST](intent://reserve/?reqno=593295#Intent;scheme=denmoku;end) / 映像両方 / 聴く
+- [Let It Go～ありのままで～](intent://reserve/?reqno=497881#Intent;scheme=denmoku;end) / 映像DAMあり / 歌う
+- [とびら開けて](intent://reserve/?reqno=308415#Intent;scheme=denmoku;end) / 映像DAMあり / 歌う
+- [テトリス](intent://reserve/?reqno=766442#Intent;scheme=denmoku;end) / 映像両方 / 聴く
+- [銀の龍の背に乗って](intent://reserve/?reqno=401554#Intent;scheme=denmoku;end) / 映像DAMのみ / 歌う
+- [勿忘](intent://reserve/?reqno=690089#Intent;scheme=denmoku;end) [0] / 映像両方 / 聴く
+- [点描の唄](intent://reserve/?reqno=619771#Intent;scheme=denmoku;end) / 聴く
+- [ノーダウト](intent://reserve/?reqno=728129#Intent;scheme=denmoku;end) / 映像両方 / 歌う
+- [丸ノ内サディスティック](intent://reserve/?reqno=583309#Intent;scheme=denmoku;end) / 歌う
+- [ultra soul](intent://reserve/?reqno=463781#Intent;scheme=denmoku;end) / 映像DAM WAOのみ / 聴く
 
 # DAM限定
 ## 曲DAMのみ
