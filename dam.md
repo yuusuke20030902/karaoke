@@ -7,11 +7,29 @@ title: DAM
 - [#タスク](#タスク)
 - [#曲DAMのみ](#曲damのみ)
 - [#映像DAMのみ](#映像damのみ)
+- [#仮面ライダー](#仮面ライダー)
+- [#スーパー戦隊](#スーパー戦隊)
+- [#ウルトラマン](#ウルトラマン)
+- [#ヒーロー](#ヒーロー)
+- [#新海監督](#新海監督)
+- [#進撃の巨人](#進撃の巨人)
+- [#けものフレンズ](#けものフレンズ)
+- [#ウマ娘](#ウマ娘)
+- [#ONE PIECE](#one-piece)
+- [#ドラえもん](#ドラえもん)
+- [#ドラゴンボール](#ドラゴンボール)
+- [#ポケモン](#ポケモン)
+- [#アニメ](#アニメ)
+- [#東方](#東方)
+- [#オタク](#オタク)
+- [#ニコニコ](#ニコニコ)
+- [#アーティスト](#アーティスト)
+- [#一般](#一般)
 
 # タスク
 - [ドラゴン・ロード](intent://reserve/?reqno=336912#Intent;scheme=denmoku;end) / 歌う
 - [EAT,KILL ALL](intent://reserve/?reqno=656639#Intent;scheme=denmoku;end) / 聴く
-- [PLAY BACK](intent://reserve/?reqno=148755#Intent;scheme=denmoku;end) [-3] / 映像両方 / 歌う
+- [PLAY BACK](intent://reserve/?reqno=148755#Intent;scheme=denmoku;end) [-2] / 映像両方 / 歌う
 - [LOVE IS THE STRONGEST](intent://reserve/?reqno=142821#Intent;scheme=denmoku;end) [-6] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#超宇宙刑事ギャバンインフィニティ) / 歌う
 - [青い果実](intent://reserve/?reqno=707605#Intent;scheme=denmoku;end) / 映像DAM WAOあり / 歌う
 - [何でも言うことを聞いてくれるフェネック](intent://reserve/?reqno=444718#Intent;scheme=denmoku;end) / 歌う
@@ -23,6 +41,7 @@ title: DAM
 - [創聖のアクエリオン](intent://reserve/?reqno=643734#Intent;scheme=denmoku;end) / 映像両方 / 聴く
 - [翔べ! ガンダム](intent://reserve/?reqno=285301#Intent;scheme=denmoku;end) / 映像両方 / 歌う
 - [RAGE OF DUST](intent://reserve/?reqno=593295#Intent;scheme=denmoku;end) / 映像両方 / 聴く
+- [美しい鰭](intent://reserve/?reqno=466346#Intent;scheme=denmoku;end) / 映像DAMあり / 聴く
 - [Let It Go～ありのままで～](intent://reserve/?reqno=497881#Intent;scheme=denmoku;end) / 映像DAMあり / 歌う
 - [とびら開けて](intent://reserve/?reqno=308415#Intent;scheme=denmoku;end) / 映像DAMあり / 歌う
 - [シル・ヴ・プレジデント](intent://reserve/?reqno=534514#Intent;scheme=denmoku;end) / 映像両方 / 歌う
@@ -209,6 +228,7 @@ title: DAM
 - [不可思議のカルテ](intent://reserve/?reqno=445075#Intent;scheme=denmoku;end) [-4] / 映像DAM WAOあり
 - [勇気100%](intent://reserve/?reqno=187217#Intent;scheme=denmoku;end) [0] / 映像DAMあり
 - [Get Wild](intent://reserve/?reqno=129402#Intent;scheme=denmoku;end) [(+1)?] / 映像DAMのみ
+- [美しい鰭](intent://reserve/?reqno=466346#Intent;scheme=denmoku;end) / 映像DAMあり / 聴く
 - [心絵](intent://reserve/?reqno=411419#Intent;scheme=denmoku;end) [-2,-1?] / 映像DAMのみ
 - [さらば碧き面影](intent://reserve/?reqno=411434#Intent;scheme=denmoku;end) [-3] / 映像なし
   - [TVサイズ](intent://reserve/?reqno=411450#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像あり
@@ -435,7 +455,7 @@ title: DAM
 
 **ゼッツ** / [検索](https://www.clubdam.com/karaokesearch/?keyword=ゼッツ)
 - [VISIONS](intent://reserve/?reqno=123973#Intent;scheme=denmoku;end) [-3] / 映像両方
-- [PLAY BACK](intent://reserve/?reqno=148755#Intent;scheme=denmoku;end) [-3] / 映像両方 / 歌う
+- [PLAY BACK](intent://reserve/?reqno=148755#Intent;scheme=denmoku;end) [-2] / 映像両方 / 歌う
   - ~~TV size~~ / 曲JOYのみ / 映像あり
 - ~~Into The Abyss~~ [-4] / 曲JOYのみ
 - [Dreams Never Sleep](intent://reserve/?reqno=156815#Intent;scheme=denmoku;end) [0]
@@ -854,7 +874,6 @@ title: DAM
 ## アニメ
  / [検索](https://www.clubdam.com/karaokesearch/?keyword=アニメ) / [#目次](#目次)
 - [残酷な天使のテーゼ](intent://reserve/?reqno=189604#Intent;scheme=denmoku;end) [-3?] / 映像両方
-- [キミがいれば](intent://reserve/?reqno=534902#Intent;scheme=denmoku;end) [-2] / 映像JOYのみ / [ナレ](https://yuusuke20030902.github.io/karaoke/text#コナン) / コナンは-4
 - [勇者](intent://reserve/?reqno=127859#Intent;scheme=denmoku;end) / 映像JOYのみ
 - [立ち上がリーヨ](intent://reserve/?reqno=328606#Intent;scheme=denmoku;end) [0] / 映像JOYのみ
 - [ブルーバード](intent://reserve/?reqno=721966#Intent;scheme=denmoku;end) [-5] / 映像JOYのみ
@@ -881,6 +900,10 @@ title: DAM
 - [RAGE OF DUST](intent://reserve/?reqno=593295#Intent;scheme=denmoku;end) / 映像両方 / 聴く
 - [閃光](intent://reserve/?reqno=686289#Intent;scheme=denmoku;end) / 映像両方
 - [祝福](intent://reserve/?reqno=127828#Intent;scheme=denmoku;end) [(+1)] / 映像両方
+
+**コナン** / [検索](https://www.clubdam.com/karaokesearch/?keyword=コナン)
+- [キミがいれば](intent://reserve/?reqno=534902#Intent;scheme=denmoku;end) [-2] / 映像JOYのみ / [ナレ](https://yuusuke20030902.github.io/karaoke/text#コナン) / コナンは-4
+- [美しい鰭](intent://reserve/?reqno=466346#Intent;scheme=denmoku;end) / 映像DAMあり / 聴く
 
 **プリキュア** / [検索](https://www.clubdam.com/karaokesearch/?keyword=プリキュア)
 - [DANZEN!ふたりはプリキュア](intent://reserve/?reqno=111023#Intent;scheme=denmoku;end) [-4] / 映像両方
