@@ -94,7 +94,7 @@ title: JOY
 - [SHOUTラララVIVA!](intent://navigation?naviGrpId=1198517&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
   - [TVサイズ](intent://navigation?naviGrpId=1206691&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
 - [フュージョンライズ!](intent://navigation?naviGrpId=659172&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 曲JOYのみ / キー変えむずい、サビ裏拍むず
-- なんでもないや [0]
+- [なんでもないや (movie ver.)](intent://navigation?naviGrpId=575336&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 5:45
   - [movie edit.](intent://navigation?naviGrpId=581781&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 3:16
 - [紅蓮の弓矢](intent://navigation?naviGrpId=257875&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAMのみ / [歌詞](https://yuusuke20030902.github.io/karaoke/text#紅蓮の弓矢)
   - [TVサイズver.](intent://navigation?naviGrpId=254301&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
@@ -523,34 +523,31 @@ title: JOY
 
 **君の名は。** / [検索](https://www.joysound.com/web/search/cross?keyword=君の名は。)
 - [夢灯籠](intent://navigation?naviGrpId=575335&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 2:10
-- 前前前世 [0]
-  - [movie ver.](intent://navigation?naviGrpId=575333&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / 4:45
+- [前前前世 (movie ver.)](intent://navigation?naviGrpId=575333&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / 4:45
   - [original ver.](intent://navigation?naviGrpId=593637&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 4:36
-- スパークル [0]
-  - [original ver.](intent://navigation?naviGrpId=593638&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 6:49
+- [スパークル [original ver.]](intent://navigation?naviGrpId=593638&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 6:49
   - [movie ver.](intent://navigation?naviGrpId=575334&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 8:55
-- なんでもないや [0]
-  - [movie ver.](intent://navigation?naviGrpId=575336&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 5:45
+- [なんでもないや (movie ver.)](intent://navigation?naviGrpId=575336&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 5:45
   - [movie edit.](intent://navigation?naviGrpId=581781&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 3:16
 
 **天気の子** / [検索](https://www.joysound.com/web/search/cross?keyword=天気の子)
 - [風たちの声](intent://navigation?naviGrpId=795800&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 4:14
   - [Movie edit](intent://navigation?naviGrpId=773665&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 2:38
-- [祝祭 feat.三浦透子](intent://navigation?naviGrpId=805313&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 4:35
+- [祝祭 feat.三浦透子](intent://navigation?naviGrpId=805313&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2,-1?] / 4:35
   - [Movie edit](intent://navigation?naviGrpId=773666&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 2:37
 - [愛にできることはまだあるかい](intent://navigation?naviGrpId=764966&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 6:55,テンポ+1、君がくれた勇気まで静か
 - [グランドエスケープ](intent://navigation?naviGrpId=903734&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 3:09,これはRAD,RAD=三浦-4
-  - [feat.三浦透子](intent://navigation?naviGrpId=805314&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 5:40
-  - [(Movie edit) feat.三浦透子](intent://navigation?naviGrpId=773667&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 5:38
+  - [feat.三浦透子](intent://navigation?naviGrpId=805314&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3,-2?] / 5:40
+  - [Movie edit feat.三浦透子](intent://navigation?naviGrpId=773667&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 5:38
 - [大丈夫](intent://navigation?naviGrpId=805315&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAMのみ / 5:36
   - [Movie edit](intent://navigation?naviGrpId=773668&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 4:19
 
 **すずめ** / [検索](https://www.joysound.com/web/search/cross?keyword=すずめ)
 - [カナタハルカ](intent://navigation?naviGrpId=951826&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / 5:56
-- [すずめ feat.十明](intent://navigation?naviGrpId=949154&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5] / 3:59
+- [すずめ feat.十明](intent://navigation?naviGrpId=949154&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 3:59
 
 **秒速** / [検索](https://www.joysound.com/web/search/cross?keyword=秒速)
-- [One more time,One more chance](intent://navigation?naviGrpId=14712&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / テンポ+2
+- [One more time,One more chance](intent://navigation?naviGrpId=14712&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAMあり / テンポ+2
 
 ## 進撃の巨人
  / [検索](https://www.joysound.com/web/search/cross?keyword=進撃の巨人) / [#目次](#目次)
@@ -569,7 +566,7 @@ title: JOY
 **2** / [検索](https://www.joysound.com/web/search/cross?keyword=2)
 - [心臓を捧げよ!](intent://navigation?naviGrpId=614695&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像なし / [歌詞](https://yuusuke20030902.github.io/karaoke/text#心臓を捧げよ)
   - [TVサイズver.](intent://navigation?naviGrpId=632741&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
-- [夕暮れの鳥](intent://navigation?naviGrpId=624013&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像なし
+- [夕暮れの鳥](intent://navigation?naviGrpId=624013&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5] / 映像なし
 
 **3** / [検索](https://www.joysound.com/web/search/cross?keyword=3)
 - [Red Swan](intent://navigation?naviGrpId=712573&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像なし
@@ -592,11 +589,17 @@ title: JOY
 - ~~二千年... 若しくは... 二万年後の君へ・・・~~ [-5,-4?] / 曲DAMのみ / 映像あり / [歌詞](https://yuusuke20030902.github.io/karaoke/text#二千年-若しくは-二万年後の君へ)
 
 **その他** / [検索](https://www.joysound.com/web/search/cross?keyword=その他)
-- [attack ON titan](intent://navigation?naviGrpId=258366&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
-- ~~theDOGS~~ [0] / 曲DAMのみ
-- [Bauklotze](intent://navigation?naviGrpId=258367&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6]
+- Call of Silence
 - [Call your name](intent://navigation?naviGrpId=258365&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
+- [attack ON titan](intent://navigation?naviGrpId=258366&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
+- [Bauklotze](intent://navigation?naviGrpId=258367&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6]
+- ~~theDOGS~~ [0] / 曲DAMのみ
+- YouSeeBIGGIRL/T:T
+- [The Reluctant Heroes](intent://navigation?naviGrpId=258363&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
+- [DOA](intent://navigation?naviGrpId=258380&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
 - [No matter where you are](intent://navigation?naviGrpId=611946&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5]
+- [Vogel im Kafig](intent://navigation?naviGrpId=258342&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
+- So ist es immer
 - [反撃の大地](intent://navigation?naviGrpId=543484&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 
 ## けものフレンズ
