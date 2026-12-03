@@ -170,6 +170,7 @@ title: DAM
 - [LINK HEARTS](intent://reserve/?reqno=152124#Intent;scheme=denmoku;end) [-3] / 映像DAM Aiのみ
 - [UNION](intent://reserve/?reqno=313162#Intent;scheme=denmoku;end) / 映像DAMのみ
 - [大丈夫](intent://reserve/?reqno=709670#Intent;scheme=denmoku;end) [0] / 映像DAMのみ / 5:36
+- [One more time,One more chance](intent://reserve/?reqno=192616#Intent;scheme=denmoku;end) [0] / 映像DAMあり / テンポ+2
 - [紅蓮の弓矢](intent://reserve/?reqno=731876#Intent;scheme=denmoku;end) [0] / 映像DAMのみ / [歌詞](https://yuusuke20030902.github.io/karaoke/text#紅蓮の弓矢)
 - [美しき残酷な世界](intent://reserve/?reqno=364990#Intent;scheme=denmoku;end) [-6] / 映像DAMのみ
 - ~~紅蓮の座標~~ [0] / 曲なし / [歌詞](https://yuusuke20030902.github.io/karaoke/text#紅蓮の座標)
@@ -615,34 +616,31 @@ title: DAM
 
 **君の名は。** / [検索](https://www.clubdam.com/karaokesearch/?keyword=君の名は。)
 - [夢灯籠](intent://reserve/?reqno=709628#Intent;scheme=denmoku;end) [0] / 2:10
-- 前前前世 [0]
-  - [movie ver.](intent://reserve/?reqno=709228#Intent;scheme=denmoku;end) / 映像両方 / 4:45
+- [前前前世 (movie ver.)](intent://reserve/?reqno=709228#Intent;scheme=denmoku;end) [0] / 映像両方 / 4:45
   - [original ver.](intent://reserve/?reqno=709290#Intent;scheme=denmoku;end) / 4:36
-- スパークル [0]
-  - [original ver.](intent://reserve/?reqno=709289#Intent;scheme=denmoku;end) / 6:49
+- [スパークル [original ver.]](intent://reserve/?reqno=709289#Intent;scheme=denmoku;end) [0] / 6:49
   - [movie ver.](intent://reserve/?reqno=709231#Intent;scheme=denmoku;end) / 8:55
-- なんでもないや [0]
-  - [movie ver.](intent://reserve/?reqno=709233#Intent;scheme=denmoku;end) / 5:45
+- [なんでもないや (movie ver.)](intent://reserve/?reqno=709233#Intent;scheme=denmoku;end) [0] / 5:45
   - ~~movie edit.~~ / 曲JOYのみ / 3:16
 
 **天気の子** / [検索](https://www.clubdam.com/karaokesearch/?keyword=天気の子)
 - [風たちの声](intent://reserve/?reqno=709664#Intent;scheme=denmoku;end) [0] / 4:14
   - [Movie edit](intent://reserve/?reqno=709657#Intent;scheme=denmoku;end) / 2:38
-- [祝祭 feat.三浦透子](intent://reserve/?reqno=709666#Intent;scheme=denmoku;end) [-3] / 4:35
+- [祝祭 feat.三浦透子](intent://reserve/?reqno=709666#Intent;scheme=denmoku;end) [-2,-1?] / 4:35
   - [Movie edit](intent://reserve/?reqno=709659#Intent;scheme=denmoku;end) / 2:37
 - [愛にできることはまだあるかい](intent://reserve/?reqno=709669#Intent;scheme=denmoku;end) [0] / 6:55,テンポ+1、君がくれた勇気まで静か
 - [グランドエスケープ](intent://reserve/?reqno=709716#Intent;scheme=denmoku;end) [0] / 3:09,これはRAD,RAD=三浦-4
-  - [feat.三浦透子](intent://reserve/?reqno=709665#Intent;scheme=denmoku;end) [-4] / 5:40
-  - [(Movie edit) feat.三浦透子](intent://reserve/?reqno=709658#Intent;scheme=denmoku;end) [-4] / 5:38
+  - [feat.三浦透子](intent://reserve/?reqno=709665#Intent;scheme=denmoku;end) [-3,-2?] / 5:40
+  - [Movie edit feat.三浦透子](intent://reserve/?reqno=709658#Intent;scheme=denmoku;end) / 5:38
 - [大丈夫](intent://reserve/?reqno=709670#Intent;scheme=denmoku;end) [0] / 映像DAMのみ / 5:36
   - [Movie edit](intent://reserve/?reqno=709660#Intent;scheme=denmoku;end) / 4:19
 
 **すずめ** / [検索](https://www.clubdam.com/karaokesearch/?keyword=すずめ)
 - [カナタハルカ](intent://reserve/?reqno=709723#Intent;scheme=denmoku;end) [0] / 映像両方 / 5:56
-- [すずめ feat.十明](intent://reserve/?reqno=709722#Intent;scheme=denmoku;end) [-5] / 3:59
+- [すずめ feat.十明](intent://reserve/?reqno=709722#Intent;scheme=denmoku;end) [-4] / 3:59
 
 **秒速** / [検索](https://www.clubdam.com/karaokesearch/?keyword=秒速)
-- [One more time,One more chance](intent://reserve/?reqno=192616#Intent;scheme=denmoku;end) [0] / テンポ+2
+- [One more time,One more chance](intent://reserve/?reqno=192616#Intent;scheme=denmoku;end) [0] / 映像DAMあり / テンポ+2
 
 ## 進撃の巨人
  / [検索](https://www.clubdam.com/karaokesearch/?keyword=進撃の巨人) / [#目次](#目次)
@@ -661,7 +659,7 @@ title: DAM
 **2** / [検索](https://www.clubdam.com/karaokesearch/?keyword=2)
 - [心臓を捧げよ!](intent://reserve/?reqno=731889#Intent;scheme=denmoku;end) [0] / 映像なし / [歌詞](https://yuusuke20030902.github.io/karaoke/text#心臓を捧げよ)
   - ~~TVサイズver.~~ / 曲JOYのみ / 映像あり
-- [夕暮れの鳥](intent://reserve/?reqno=578170#Intent;scheme=denmoku;end) / 映像なし
+- [夕暮れの鳥](intent://reserve/?reqno=578170#Intent;scheme=denmoku;end) [-5] / 映像なし
 
 **3** / [検索](https://www.clubdam.com/karaokesearch/?keyword=3)
 - [Red Swan](intent://reserve/?reqno=132049#Intent;scheme=denmoku;end) [0] / 映像なし
@@ -684,11 +682,17 @@ title: DAM
 - [二千年... 若しくは... 二万年後の君へ・・・](intent://reserve/?reqno=731897#Intent;scheme=denmoku;end) [-5,-4?] / 曲DAMのみ / 映像あり / [歌詞](https://yuusuke20030902.github.io/karaoke/text#二千年-若しくは-二万年後の君へ)
 
 **その他** / [検索](https://www.clubdam.com/karaokesearch/?keyword=その他)
-- [attack ON titan](intent://reserve/?reqno=365926#Intent;scheme=denmoku;end) [0]
-- [theDOGS](intent://reserve/?reqno=373718#Intent;scheme=denmoku;end) [0] / 曲DAMのみ
-- [Bauklotze](intent://reserve/?reqno=366843#Intent;scheme=denmoku;end) [-6]
+- [Call of Silence](intent://reserve/?reqno=449238#Intent;scheme=denmoku;end)
 - [Call your name](intent://reserve/?reqno=365928#Intent;scheme=denmoku;end) [0]
+- [attack ON titan](intent://reserve/?reqno=365926#Intent;scheme=denmoku;end) [0]
+- [Bauklotze](intent://reserve/?reqno=366843#Intent;scheme=denmoku;end) [-6]
+- [theDOGS](intent://reserve/?reqno=373718#Intent;scheme=denmoku;end) [0] / 曲DAMのみ
+- [YouSeeBIGGIRL/T:T](intent://reserve/?reqno=449239#Intent;scheme=denmoku;end)
+- [The Reluctant Heroes](intent://reserve/?reqno=365927#Intent;scheme=denmoku;end)
+- [DOA](intent://reserve/?reqno=365925#Intent;scheme=denmoku;end)
 - [No matter where you are](intent://reserve/?reqno=378088#Intent;scheme=denmoku;end) [-5]
+- [Vogel im Kafig](intent://reserve/?reqno=366841#Intent;scheme=denmoku;end)
+- [So ist es immer](intent://reserve/?reqno=449271#Intent;scheme=denmoku;end)
 - [反撃の大地](intent://reserve/?reqno=374292#Intent;scheme=denmoku;end) [0]
 
 ## けものフレンズ
