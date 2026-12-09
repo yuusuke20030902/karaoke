@@ -88,21 +88,22 @@ title: JOY
 - [中島みゆきメドレー2](intent://navigation?naviGrpId=86341&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 歌う
 - [ノーダウト](intent://navigation?naviGrpId=685900&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0,-3] / 映像両方 / 多分キー変えむずい / 歌う
 - [ノンフィクション](intent://navigation?naviGrpId=624166&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / 歌う
+- [孤独のあかつき](intent://navigation?naviGrpId=253860&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 歌う
 - [PERFECT HUMAN](intent://navigation?naviGrpId=562610&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / 歌う
 
 # JOY限定
 ## 曲JOYのみ
 
-**[平成](#song-heading-7)**
+**[仮面ライダー / 平成](#song-heading-7)**
 
 
-**[ビルド](#song-heading-114)**
+**[仮面ライダー / ビルド](#song-heading-114)**
 
 - ~~Frontier~~ [0] / 曲DAMのみ
   - [Movie Version](intent://navigation?naviGrpId=1083787&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ
 - ~~Rewrite the story~~ [0] / 曲DAMのみ
   - [Short Ver.](intent://navigation?naviGrpId=891811&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ
-- ~~Will save us~~ [-3] / 曲DAMのみ
+- ~~Will save us~~ [-3] / 曲DAMのみ / テンポ+1
   - [Short Ver.](intent://navigation?naviGrpId=891812&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ
 - [PLAY BACK](intent://navigation?naviGrpId=1166229&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像両方
   - [TV size](intent://navigation?naviGrpId=1180438&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
@@ -129,10 +130,10 @@ title: JOY
 - [チルノのパーフェクトさんすう教室](intent://navigation?naviGrpId=130953&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像なし
   - [Short.ver](intent://navigation?naviGrpId=126354&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
 
-**[2年前](#song-heading-449)**
+**[ONE PIECE / メドレー](#song-heading-449)**
 
-- [ウィーゴー!](intent://navigation?naviGrpId=185220&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#ウィーゴー) / 一味=原+4
-  - [麦わらの一味Ver.](intent://navigation?naviGrpId=1071460&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
+- [ウィーゴー!](intent://navigation?naviGrpId=185220&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#ウィーゴー)
+  - [麦わらの一味Ver.](intent://navigation?naviGrpId=1071460&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり / 一味=原+4
 - [CHA-LA HEAD-CHA-LA](intent://navigation?naviGrpId=7770&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
   - [FLOW](intent://navigation?naviGrpId=250983&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
 - [月光](intent://navigation?naviGrpId=573173&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 曲JOYのみ
@@ -141,13 +142,13 @@ title: JOY
   - [サビカラ](intent://navigation?naviGrpId=1215277&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3?] / 曲JOYのみ / 38秒
 - [ウーニャカ](intent://navigation?naviGrpId=1146151&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5] / 曲JOYのみ
 
-**[中島メドレー](#song-heading-703)**
+**[アーティスト / 中島メドレー](#song-heading-703)**
 
 - [爆裂愛しすぎて滅!](intent://navigation?naviGrpId=1217314&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 曲JOYのみ
 
 ## 映像JOYのみ
 
-**[アマゾンズ](#song-heading-102)**
+**[仮面ライダー / アマゾンズ](#song-heading-102)**
 
 - [PLAY BACK](intent://navigation?naviGrpId=1166229&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像両方
   - [TV size](intent://navigation?naviGrpId=1180438&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
@@ -169,12 +170,12 @@ title: JOY
 - [衝撃](intent://navigation?naviGrpId=861882&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像JOYのみ
 - [ぼくのフレンド](intent://navigation?naviGrpId=605811&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像JOYのみ
 
-**[シンデレラグレイ](#song-heading-407)**
+**[ウマ娘 / シンデレラグレイ](#song-heading-407)**
 
 - [チルノのパーフェクトさんすう教室](intent://navigation?naviGrpId=130953&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像なし
   - [Short.ver](intent://navigation?naviGrpId=126354&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
-- [ウィーゴー!](intent://navigation?naviGrpId=185220&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#ウィーゴー) / 一味=原+4
-  - [麦わらの一味Ver.](intent://navigation?naviGrpId=1071460&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
+- [ウィーゴー!](intent://navigation?naviGrpId=185220&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#ウィーゴー)
+  - [麦わらの一味Ver.](intent://navigation?naviGrpId=1071460&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり / 一味=原+4
 - [Dear sunrise](intent://navigation?naviGrpId=1016734&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像JOYのみ
 
 **[ドラゴンボール](#song-heading-512)**
@@ -193,6 +194,7 @@ title: JOY
 - [ミュージック・アワー](intent://navigation?naviGrpId=25816&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像JOYのみ
 - [愛 スクリ～ム！](intent://navigation?naviGrpId=1071868&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
 - [正解](intent://navigation?naviGrpId=1013899&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ / [聴く](https://music.youtube.com/search?q=%E6%AD%A3%E8%A7%A3)
+- [Daydream Believer](intent://navigation?naviGrpId=12347&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
 
 # 曲一覧
 
@@ -203,7 +205,7 @@ title: JOY
 <a id="song-heading-3"></a>
 **昭和** / [検索](https://www.joysound.com/web/search/cross?keyword=昭和)
 
-- [ドラゴン・ロード](intent://navigation?naviGrpId=39099&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
+- [ドラゴン・ロード](intent://navigation?naviGrpId=39099&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0,(+1)?]
 - [仮面ライダーBLACK](intent://navigation?naviGrpId=7714&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+4] / 映像DAMあり
 - [仮面ライダーBLACK RX](intent://navigation?naviGrpId=7766&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAMあり
 
@@ -411,9 +413,9 @@ title: JOY
 - [多重露光](intent://navigation?naviGrpId=872261&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3,-2?] / DAMうるさい
 - ~~Rewrite the story~~ [0] / 曲DAMのみ
   - [Short Ver.](intent://navigation?naviGrpId=891811&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ
-- ~~Will save us~~ [-3] / 曲DAMのみ
+- ~~Will save us~~ [-3] / 曲DAMのみ / テンポ+1
   - [Short Ver.](intent://navigation?naviGrpId=891812&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ
-- ~~The story never ends~~ [-5] / 曲DAMのみ
+- ~~The story never ends~~ [-5] / 曲DAMのみ / テンポ+2
 - ~~Bittersweet(Movie Version) ~~ [(+4)] / 曲DAMのみ
 
 <a id="song-heading-144"></a>
@@ -546,7 +548,7 @@ title: JOY
 - [ウルトラマンガイア!](intent://navigation?naviGrpId=20167&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [原] / 映像両方
 - [Spirit](intent://navigation?naviGrpId=11686&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [原] / 映像両方
 - [英雄](intent://navigation?naviGrpId=46981&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAM WAOのみ
-- [青い果実](intent://navigation?naviGrpId=59954&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAM WAOあり
+- [青い果実](intent://navigation?naviGrpId=59954&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAM WAOあり / テンポ+1
 - [ウルトラマンマックス](intent://navigation?naviGrpId=60579&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAM WAOのみ
 - [ウルトラマンメビウス](intent://navigation?naviGrpId=81564&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAM WAOのみ
 - [ウルトラの奇跡](intent://navigation?naviGrpId=120116&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 前奏41秒
@@ -813,7 +815,7 @@ title: JOY
 
 <a id="song-heading-383"></a>
 ## ウマ娘
- / [検索](https://www.joysound.com/web/search/cross?keyword=ウマ娘) / [#目次](#目次) / 映像DAM WAOあり
+ / [検索](https://www.joysound.com/web/search/cross?keyword=ウマ娘) / [#目次](#目次) / 曲DAMのみ / 映像WAO
 
 <a id="song-heading-384"></a>
 **一期** / [検索](https://www.joysound.com/web/search/cross?keyword=一期)
@@ -905,7 +907,7 @@ title: JOY
  / [検索](https://www.joysound.com/web/search/cross?keyword=ONE%20PIECE) / [#目次](#目次) / [歴代](https://dic.pixiv.net/a/アニワン#h3_4)
 
 <a id="song-heading-449"></a>
-**2年前** / [検索](https://www.joysound.com/web/search/cross?keyword=2年前) / 曲JOYのみ
+**メドレー** / [検索](https://www.joysound.com/web/search/cross?keyword=メドレー) / 曲JOYのみ
 
 - [ONE PIECEメドレー1 ～海賊王に俺はなる!～](intent://navigation?naviGrpId=47552&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 8:04 / 冒頭途中＋1サビ / ウィーアー！ / Believe / memories / RUN! RUN! RUN! / BON VOYAGE! / ヒカリへ（Yeahも） / しょうちのすけ / Shining ray / Free Will / ココロのちず（1番全部）
 - [ONE PIECEメドレー2](intent://navigation?naviGrpId=149699&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ
@@ -933,8 +935,8 @@ title: JOY
 <a id="song-heading-469"></a>
 **2年後** / [検索](https://www.joysound.com/web/search/cross?keyword=2年後)
 
-- [ウィーゴー!](intent://navigation?naviGrpId=185220&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#ウィーゴー) / 一味=原+4
-  - [麦わらの一味Ver.](intent://navigation?naviGrpId=1071460&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり
+- [ウィーゴー!](intent://navigation?naviGrpId=185220&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#ウィーゴー)
+  - [麦わらの一味Ver.](intent://navigation?naviGrpId=1071460&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 映像あり / 一味=原+4
 - [HANDS UP!](intent://navigation?naviGrpId=259002&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMのみ
 - [Wake up!](intent://navigation?naviGrpId=1092945&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOY X1･DAM
 - [Hard Knock Days](intent://navigation?naviGrpId=490830&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像なし
@@ -962,7 +964,7 @@ title: JOY
 <a id="song-heading-492"></a>
 ## ドラえもん
  / [検索](https://www.joysound.com/web/search/cross?keyword=ドラえもん) / [#目次](#目次) / 映像DAMのみ
-- [YUME日和](intent://navigation?naviGrpId=27966&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像DAMのみ
+- [YUME日和](intent://navigation?naviGrpId=27966&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像DAMのみ / テンポ+1
 - [ボクノート](intent://navigation?naviGrpId=20328&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [(+1)] / 映像DAMのみ
 
 <a id="song-heading-495"></a>
@@ -1385,5 +1387,6 @@ title: JOY
 - [チャンカパーナ](intent://navigation?naviGrpId=231795&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0,-1?] / 映像両方
 - [死ぬか生きるか](intent://navigation?naviGrpId=1201987&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / [聴く](https://music.youtube.com/search?q=%E6%AD%BB%E3%81%AC%E3%81%8B%E7%94%9F%E3%81%8D%E3%82%8B%E3%81%8B)
 - [ノンフィクション](intent://navigation?naviGrpId=624166&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / 歌う
-- [孤独のあかつき](intent://navigation?naviGrpId=253860&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
+- [孤独のあかつき](intent://navigation?naviGrpId=253860&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 歌う
 - [PERFECT HUMAN](intent://navigation?naviGrpId=562610&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / 歌う
+- [Daydream Believer](intent://navigation?naviGrpId=12347&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ

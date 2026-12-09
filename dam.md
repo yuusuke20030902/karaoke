@@ -88,6 +88,7 @@ title: DAM
 - ~~中島みゆきメドレー2~~ / 曲JOYのみ / 歌う
 - [ノーダウト](intent://reserve/?reqno=728129#Intent;scheme=denmoku;end) [0,-3] / 映像両方 / 多分キー変えむずい / 歌う
 - [ノンフィクション](intent://reserve/?reqno=656022#Intent;scheme=denmoku;end) [0] / 映像両方 / 歌う
+- [孤独のあかつき](intent://reserve/?reqno=319622#Intent;scheme=denmoku;end) / 歌う
 - [PERFECT HUMAN](intent://reserve/?reqno=599497#Intent;scheme=denmoku;end) / 映像両方 / 歌う
 
 # DAM限定
@@ -102,30 +103,9 @@ title: DAM
 
 **[進撃の巨人](#song-heading-306)**
 
-- [Make debut!](intent://reserve/?reqno=442042#Intent;scheme=denmoku;end) [-4]
-  - [ゲームサイズVer.](intent://reserve/?reqno=116134#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [グロウアップ・シャイン!](intent://reserve/?reqno=442417#Intent;scheme=denmoku;end) [-7]
-  - [ゲームサイズVer.](intent://reserve/?reqno=116185#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [Special Record!](intent://reserve/?reqno=443818#Intent;scheme=denmoku;end) [-4]
-  - [ゲームサイズVer.](intent://reserve/?reqno=116133#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [ユメヲカケル！](intent://reserve/?reqno=453780#Intent;scheme=denmoku;end) [-5]
-  - [ゲームサイズVer.](intent://reserve/?reqno=116178#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [winning the soul](intent://reserve/?reqno=454110#Intent;scheme=denmoku;end) [-5]
-  - [ゲームサイズVer.](intent://reserve/?reqno=116129#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [ささやかな祈り](intent://reserve/?reqno=454454#Intent;scheme=denmoku;end) [-7]
-  - [ゲームサイズVer.](intent://reserve/?reqno=116177#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [ソシテミンナノ](intent://reserve/?reqno=337937#Intent;scheme=denmoku;end) [-6]
-  - [ゲームサイズVer.](intent://reserve/?reqno=127576#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [Glorious Moment！](intent://reserve/?reqno=335691#Intent;scheme=denmoku;end) [-7]
-  - [ゲームサイズVer.](intent://reserve/?reqno=127573#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [Ready!! Steady!! Derby!!](intent://reserve/?reqno=339832#Intent;scheme=denmoku;end) [-7,+4?]
-  - [ゲームサイズVer.](intent://reserve/?reqno=127579#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [ぴょいっと♪はれるや!](intent://reserve/?reqno=452575#Intent;scheme=denmoku;end) [-7]
-  - [ゲームサイズVer.](intent://reserve/?reqno=116183#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [GIRLS' LEGEND U](intent://reserve/?reqno=454476#Intent;scheme=denmoku;end) [+4]
-  - [オープニングムービー](intent://reserve/?reqno=116125#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
-- [うまぴょい伝説](intent://reserve/?reqno=378269#Intent;scheme=denmoku;end) [-6] / テンポ-1
-  - [ゲームサイズVer.](intent://reserve/?reqno=116127#Intent;scheme=denmoku;end) / 曲DAMのみ / 映像WAO
+
+**[ウマ娘](#song-heading-383)**
+
 - [星色夜空](intent://reserve/?reqno=747598#Intent;scheme=denmoku;end) [-5] / 曲DAMのみ
 - [夜桜に君を隠して](intent://reserve/?reqno=747210#Intent;scheme=denmoku;end) [-5] / 曲DAMのみ / [聴く](https://music.youtube.com/search?q=%E5%A4%9C%E6%A1%9C%E3%81%AB%E5%90%9B%E3%82%92%E9%9A%A0%E3%81%97%E3%81%A6)
 - [ウィーアー!](intent://reserve/?reqno=628401#Intent;scheme=denmoku;end) [原] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#ウィーアー) / 一味=原+0
@@ -230,7 +210,7 @@ title: DAM
 <a id="song-heading-3"></a>
 **昭和** / [検索](https://www.clubdam.com/karaokesearch/?keyword=昭和)
 
-- [ドラゴン・ロード](intent://reserve/?reqno=336912#Intent;scheme=denmoku;end) [0]
+- [ドラゴン・ロード](intent://reserve/?reqno=336912#Intent;scheme=denmoku;end) [0,(+1)?]
 - [仮面ライダーBLACK](intent://reserve/?reqno=286501#Intent;scheme=denmoku;end) [+4] / 映像DAMあり
 - [仮面ライダーBLACK RX](intent://reserve/?reqno=286003#Intent;scheme=denmoku;end) [0] / 映像DAMあり
 
@@ -438,9 +418,9 @@ title: DAM
 - [多重露光](intent://reserve/?reqno=566208#Intent;scheme=denmoku;end) [-3,-2?] / DAMうるさい
 - [Rewrite the story](intent://reserve/?reqno=455678#Intent;scheme=denmoku;end) [0] / 曲DAMのみ
   - ~~Short Ver.~~ / 曲JOYのみ
-- [Will save us](intent://reserve/?reqno=455686#Intent;scheme=denmoku;end) [-3] / 曲DAMのみ
+- [Will save us](intent://reserve/?reqno=455686#Intent;scheme=denmoku;end) [-3] / 曲DAMのみ / テンポ+1
   - ~~Short Ver.~~ / 曲JOYのみ
-- [The story never ends](intent://reserve/?reqno=455689#Intent;scheme=denmoku;end) [-5] / 曲DAMのみ
+- [The story never ends](intent://reserve/?reqno=455689#Intent;scheme=denmoku;end) [-5] / 曲DAMのみ / テンポ+2
 - [Bittersweet(Movie Version) ](intent://reserve/?reqno=122976#Intent;scheme=denmoku;end) [(+4)] / 曲DAMのみ
 
 <a id="song-heading-144"></a>
@@ -573,7 +553,7 @@ title: DAM
 - [ウルトラマンガイア!](intent://reserve/?reqno=583401#Intent;scheme=denmoku;end) [原] / 映像両方
 - [Spirit](intent://reserve/?reqno=693601#Intent;scheme=denmoku;end) [原] / 映像両方
 - [英雄](intent://reserve/?reqno=707604#Intent;scheme=denmoku;end) [0] / 映像DAM WAOのみ
-- [青い果実](intent://reserve/?reqno=707605#Intent;scheme=denmoku;end) [0] / 映像DAM WAOあり
+- [青い果実](intent://reserve/?reqno=707605#Intent;scheme=denmoku;end) [0] / 映像DAM WAOあり / テンポ+1
 - [ウルトラマンマックス](intent://reserve/?reqno=120029#Intent;scheme=denmoku;end) [0] / 映像DAM WAOのみ
 - [ウルトラマンメビウス](intent://reserve/?reqno=693608#Intent;scheme=denmoku;end) [0] / 映像DAM WAOのみ
 - [ウルトラの奇跡](intent://reserve/?reqno=693619#Intent;scheme=denmoku;end) [0] / 前奏41秒
@@ -840,7 +820,7 @@ title: DAM
 
 <a id="song-heading-383"></a>
 ## ウマ娘
- / [検索](https://www.clubdam.com/karaokesearch/?keyword=ウマ娘) / [#目次](#目次) / 映像DAM WAOあり
+ / [検索](https://www.clubdam.com/karaokesearch/?keyword=ウマ娘) / [#目次](#目次) / 曲DAMのみ / 映像WAO
 
 <a id="song-heading-384"></a>
 **一期** / [検索](https://www.clubdam.com/karaokesearch/?keyword=一期)
@@ -932,7 +912,7 @@ title: DAM
  / [検索](https://www.clubdam.com/karaokesearch/?keyword=ONE%20PIECE) / [#目次](#目次) / [歴代](https://dic.pixiv.net/a/アニワン#h3_4)
 
 <a id="song-heading-449"></a>
-**2年前** / [検索](https://www.clubdam.com/karaokesearch/?keyword=2年前) / 曲JOYのみ
+**メドレー** / [検索](https://www.clubdam.com/karaokesearch/?keyword=メドレー) / 曲JOYのみ
 
 - ~~ONE PIECEメドレー1 ～海賊王に俺はなる!～~~ / 曲JOYのみ / 8:04 / 冒頭途中＋1サビ / ウィーアー！ / Believe / memories / RUN! RUN! RUN! / BON VOYAGE! / ヒカリへ（Yeahも） / しょうちのすけ / Shining ray / Free Will / ココロのちず（1番全部）
 - ~~ONE PIECEメドレー2~~ / 曲JOYのみ
@@ -960,8 +940,8 @@ title: DAM
 <a id="song-heading-469"></a>
 **2年後** / [検索](https://www.clubdam.com/karaokesearch/?keyword=2年後)
 
-- [ウィーゴー!](intent://reserve/?reqno=628427#Intent;scheme=denmoku;end) [0] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#ウィーゴー) / 一味=原+4
-  - ~~麦わらの一味Ver.~~ / 曲JOYのみ / 映像あり
+- [ウィーゴー!](intent://reserve/?reqno=628427#Intent;scheme=denmoku;end) [0] / 映像両方 / [ナレ](https://yuusuke20030902.github.io/karaoke/text#ウィーゴー)
+  - ~~麦わらの一味Ver.~~ / 曲JOYのみ / 映像あり / 一味=原+4
 - [HANDS UP!](intent://reserve/?reqno=591861#Intent;scheme=denmoku;end) / 映像DAMのみ
 - [Wake up!](intent://reserve/?reqno=621977#Intent;scheme=denmoku;end) / 映像JOY X1･DAM
 - [Hard Knock Days](intent://reserve/?reqno=685505#Intent;scheme=denmoku;end) / 映像なし
@@ -989,7 +969,7 @@ title: DAM
 <a id="song-heading-492"></a>
 ## ドラえもん
  / [検索](https://www.clubdam.com/karaokesearch/?keyword=ドラえもん) / [#目次](#目次) / 映像DAMのみ
-- [YUME日和](intent://reserve/?reqno=740972#Intent;scheme=denmoku;end) [-6] / 映像DAMのみ
+- [YUME日和](intent://reserve/?reqno=740972#Intent;scheme=denmoku;end) [-6] / 映像DAMのみ / テンポ+1
 - [ボクノート](intent://reserve/?reqno=502619#Intent;scheme=denmoku;end) [(+1)] / 映像DAMのみ
 
 <a id="song-heading-495"></a>
@@ -1412,5 +1392,6 @@ title: DAM
 - [チャンカパーナ](intent://reserve/?reqno=629887#Intent;scheme=denmoku;end) [0,-1?] / 映像両方
 - 死ぬか生きるか / [聴く](https://music.youtube.com/search?q=%E6%AD%BB%E3%81%AC%E3%81%8B%E7%94%9F%E3%81%8D%E3%82%8B%E3%81%8B)
 - [ノンフィクション](intent://reserve/?reqno=656022#Intent;scheme=denmoku;end) [0] / 映像両方 / 歌う
-- [孤独のあかつき](intent://reserve/?reqno=319622#Intent;scheme=denmoku;end)
+- [孤独のあかつき](intent://reserve/?reqno=319622#Intent;scheme=denmoku;end) / 歌う
 - [PERFECT HUMAN](intent://reserve/?reqno=599497#Intent;scheme=denmoku;end) / 映像両方 / 歌う
+- [Daydream Believer](intent://reserve/?reqno=119512#Intent;scheme=denmoku;end) / 映像JOYのみ
