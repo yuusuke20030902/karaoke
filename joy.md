@@ -53,6 +53,7 @@ title: JOY
 - [ベストウイッシュ!](intent://navigation?naviGrpId=158418&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / [聴く](https://music.youtube.com/search?q=%E3%83%99%E3%82%B9%E3%83%88%E3%82%A6%E3%82%A4%E3%83%83%E3%82%B7%E3%83%A5%21)
 - [コネクト](intent://navigation?naviGrpId=160892&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5] / 映像両方 / [聴く](https://music.youtube.com/search?q=%E3%82%B3%E3%83%8D%E3%82%AF%E3%83%88)
 - [創聖のアクエリオン](intent://navigation?naviGrpId=57356&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像両方 / 途中知らない / [聴く](https://music.youtube.com/search?q=%E5%89%B5%E8%81%96%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%A8%E3%83%AA%E3%82%AA%E3%83%B3)
+- [DEJA VU](intent://navigation?naviGrpId=130817&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / [聴く](https://music.youtube.com/search?q=DEJA%20VU)
 - ~~サムライハート(Some Like It Hot!!)~~ / 曲DAMのみ / 映像あり / 銀魂 / [聴く](https://music.youtube.com/search?q=%E3%82%B5%E3%83%A0%E3%83%A9%E3%82%A4%E3%83%8F%E3%83%BC%E3%83%88%28Some%20Like%20It%20Hot%21%21%29)
 - ~~THE DAY~~ / 曲DAMのみ / 映像あり / 僕のヒーローアカデミア / [聴く](https://music.youtube.com/search?q=THE%20DAY)
 - ~~FLY HIGH!!~~ / 曲DAMのみ / 映像あり / ハイキュー!! / [聴く](https://music.youtube.com/search?q=FLY%20HIGH%21%21)
@@ -64,14 +65,15 @@ title: JOY
 - [閃光](intent://navigation?naviGrpId=908906&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像両方 / 途中知らない / [聴く](https://music.youtube.com/search?q=%E9%96%83%E5%85%89)
 - [美しい鰭](intent://navigation?naviGrpId=967965&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOY X1･DAM / [聴く](https://music.youtube.com/search?q=%E7%BE%8E%E3%81%97%E3%81%84%E9%B0%AD)
 - [相思相愛](intent://navigation?naviGrpId=1149550&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+3,-6?] / 映像両方 / [聴く](https://music.youtube.com/search?q=%E7%9B%B8%E6%80%9D%E7%9B%B8%E6%84%9B)
-- [廻廻奇譚](intent://navigation?naviGrpId=852241&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0,-4?] / [聴く](https://music.youtube.com/search?q=%E5%BB%BB%E5%BB%BB%E5%A5%87%E8%AD%9A)
 - [LOST IN PARADISE](intent://navigation?naviGrpId=852242&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / [聴く](https://music.youtube.com/search?q=LOST%20IN%20PARADISE)
 - [A Whole New World](intent://navigation?naviGrpId=158022&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / [聴く](https://music.youtube.com/search?q=A%20Whole%20New%20World)
 - [ホール・ニュー・ワールド](intent://navigation?naviGrpId=22760&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / [聴く](https://music.youtube.com/search?q=%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89)
 - [テトリス](intent://navigation?naviGrpId=1075484&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [(+2?)] / 映像両方 / [聴く](https://music.youtube.com/search?q=%E3%83%86%E3%83%88%E3%83%AA%E3%82%B9)
+- [強風オールバック](intent://navigation?naviGrpId=972239&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E5%BC%B7%E9%A2%A8%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF)
 - [レッツゴー!陰陽師](intent://navigation?naviGrpId=104447&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E3%83%AC%E3%83%83%E3%83%84%E3%82%B4%E3%83%BC%21%E9%99%B0%E9%99%BD%E5%B8%AB)
 - [青と夏](intent://navigation?naviGrpId=697674&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / [聴く](https://music.youtube.com/search?q=%E9%9D%92%E3%81%A8%E5%A4%8F)
 - [時代](intent://navigation?naviGrpId=881&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / [聴く](https://music.youtube.com/search?q=%E6%99%82%E4%BB%A3)
+- [Overdose](intent://navigation?naviGrpId=933159&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ / [聴く](https://music.youtube.com/search?q=Overdose)
 - [奏](intent://navigation?naviGrpId=27353&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E5%A5%8F)
 - [水平線](intent://navigation?naviGrpId=850206&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E6%B0%B4%E5%B9%B3%E7%B7%9A)
 - [蕾](intent://navigation?naviGrpId=99432&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E8%95%BE)
@@ -84,6 +86,7 @@ title: JOY
 - [死ぬか生きるか](intent://navigation?naviGrpId=1201987&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / [聴く](https://music.youtube.com/search?q=%E6%AD%BB%E3%81%AC%E3%81%8B%E7%94%9F%E3%81%8D%E3%82%8B%E3%81%8B)
 - [孤独のあかつき](intent://navigation?naviGrpId=253860&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4?] / [聴く](https://music.youtube.com/search?q=%E5%AD%A4%E7%8B%AC%E3%81%AE%E3%81%82%E3%81%8B%E3%81%A4%E3%81%8D)
 - [Daydream Believer](intent://navigation?naviGrpId=12347&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ / [聴く](https://music.youtube.com/search?q=Daydream%20Believer)
+- [オトナブルー](intent://navigation?naviGrpId=839612&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E3%82%AA%E3%83%88%E3%83%8A%E3%83%96%E3%83%AB%E3%83%BC)
 
 # 歌う
 - [中島みゆきヒットソングメドレー](intent://navigation?naviGrpId=415487&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 歌う
@@ -144,7 +147,7 @@ title: JOY
   - [サビカラ](intent://navigation?naviGrpId=1215277&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3?] / 曲JOYのみ / 38秒
 - [ウーニャカ](intent://navigation?naviGrpId=1146151&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5] / 曲JOYのみ
 
-**[アーティスト / 中島メドレー](#song-heading-704)**
+**[アーティスト / 中島メドレー](#song-heading-706)**
 
 - [爆裂愛しすぎて滅!](intent://navigation?naviGrpId=1217314&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 曲JOYのみ
 
@@ -193,6 +196,8 @@ title: JOY
 - [お返事まだカナ？おじさん構文！](intent://navigation?naviGrpId=1115375&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ
 - [ラグトレイン](intent://navigation?naviGrpId=849126&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
 - [目撃！テト31世](intent://navigation?naviGrpId=1151390&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ
+- [プロポーズ](intent://navigation?naviGrpId=1104387&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
+- [Overdose](intent://navigation?naviGrpId=933159&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ / [聴く](https://music.youtube.com/search?q=Overdose)
 - [ミュージック・アワー](intent://navigation?naviGrpId=25816&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像JOYのみ
 - [愛 スクリ～ム！](intent://navigation?naviGrpId=1071868&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
 - [正解](intent://navigation?naviGrpId=1013899&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ / [聴く](https://music.youtube.com/search?q=%E6%AD%A3%E8%A7%A3)
@@ -1050,8 +1055,9 @@ title: JOY
 - [サザエさん](intent://navigation?naviGrpId=8714&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / サビだけ調高いぞ
 - [サザエさん一家](intent://navigation?naviGrpId=12407&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [原-4]
 - [おどるポンポコリン](intent://navigation?naviGrpId=2462&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像DAMあり
+- [DEJA VU](intent://navigation?naviGrpId=130817&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / [聴く](https://music.youtube.com/search?q=DEJA%20VU)
 
-<a id="song-heading-562"></a>
+<a id="song-heading-563"></a>
 **JUMP MV** / [検索](https://www.joysound.com/web/search/cross?keyword=JUMP%20MV) / 曲DAMのみ / 映像あり / 1番だけ
 
 - ~~シルエット~~ / 曲DAMのみ / 映像あり / NARUTO -ナルト-
@@ -1064,7 +1070,7 @@ title: JOY
 - ~~三原色~~ / 曲DAMのみ / 映像あり / Dr.STONE / [聴く](https://music.youtube.com/search?q=%E4%B8%89%E5%8E%9F%E8%89%B2)
 - ~~Start over!~~ / 曲DAMのみ / 映像あり / HUNTER×HUNTER / [聴く](https://music.youtube.com/search?q=Start%20over%21)
 
-<a id="song-heading-572"></a>
+<a id="song-heading-573"></a>
 **ガンダム** / [検索](https://www.joysound.com/web/search/cross?keyword=ガンダム)
 
 - [翔べ! ガンダム](intent://navigation?naviGrpId=7807&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [(+1,+2?)] / 映像両方
@@ -1074,45 +1080,45 @@ title: JOY
 - [閃光](intent://navigation?naviGrpId=908906&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像両方 / 途中知らない / [聴く](https://music.youtube.com/search?q=%E9%96%83%E5%85%89)
 - [祝福](intent://navigation?naviGrpId=945949&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [(+1)] / 映像両方
 
-<a id="song-heading-579"></a>
+<a id="song-heading-580"></a>
 **コナン** / [検索](https://www.joysound.com/web/search/cross?keyword=コナン)
 
 - [キミがいれば](intent://navigation?naviGrpId=35564&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像JOYのみ / [ナレ](https://yuusuke20030902.github.io/karaoke/text#コナン) / コナンは-4
 - [美しい鰭](intent://navigation?naviGrpId=967965&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOY X1･DAM / [聴く](https://music.youtube.com/search?q=%E7%BE%8E%E3%81%97%E3%81%84%E9%B0%AD)
 - [相思相愛](intent://navigation?naviGrpId=1149550&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+3,-6?] / 映像両方 / [聴く](https://music.youtube.com/search?q=%E7%9B%B8%E6%80%9D%E7%9B%B8%E6%84%9B)
 
-<a id="song-heading-583"></a>
+<a id="song-heading-584"></a>
 **プリキュア** / [検索](https://www.joysound.com/web/search/cross?keyword=プリキュア)
 
 - [DANZEN!ふたりはプリキュア](intent://navigation?naviGrpId=27492&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 映像両方
 
-<a id="song-heading-585"></a>
+<a id="song-heading-586"></a>
 **メジャー** / [検索](https://www.joysound.com/web/search/cross?keyword=メジャー) / 映像DAMのみ
 
 - [心絵](intent://navigation?naviGrpId=10150&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2,-1?] / 映像DAMのみ
 - [さらば碧き面影](intent://navigation?naviGrpId=37092&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像なし
   - ~~TVサイズ~~ / 曲DAMのみ / 映像あり
 
-<a id="song-heading-589"></a>
+<a id="song-heading-590"></a>
 **時をかける少女** / [検索](https://www.joysound.com/web/search/cross?keyword=時をかける少女)
 
 - [変わらないもの](intent://navigation?naviGrpId=99643&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像なし
 - [ガーネット](intent://navigation?naviGrpId=84615&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像DAMのみ
 
-<a id="song-heading-592"></a>
+<a id="song-heading-593"></a>
 **リコリコ** / [検索](https://www.joysound.com/web/search/cross?keyword=リコリコ)
 
 - [ALIVE](intent://navigation?naviGrpId=930318&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像両方
 - [花の塔](intent://navigation?naviGrpId=931984&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+5] / 映像両方
 
-<a id="song-heading-595"></a>
+<a id="song-heading-596"></a>
 **クレしん** / [検索](https://www.joysound.com/web/search/cross?keyword=クレしん)
 
 - [キミに100パーセント](intent://navigation?naviGrpId=247928&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5]
 - [はちゃめちゃわちゃライフ！](intent://navigation?naviGrpId=1132240&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
 - [RPG](intent://navigation?naviGrpId=251945&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像DAMのみ
 
-<a id="song-heading-599"></a>
+<a id="song-heading-600"></a>
 **暗殺教室** / [検索](https://www.joysound.com/web/search/cross?keyword=暗殺教室)
 
 - [青春サツバツ論](intent://navigation?naviGrpId=417624&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5,-6?]
@@ -1124,10 +1130,10 @@ title: JOY
 - [また君に会える日](intent://navigation?naviGrpId=566587&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4]
 - [旅立ちのうた](intent://navigation?naviGrpId=580032&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 
-<a id="song-heading-608"></a>
+<a id="song-heading-609"></a>
 **呪術廻戦** / [検索](https://www.joysound.com/web/search/cross?keyword=呪術廻戦)
 
-- [廻廻奇譚](intent://navigation?naviGrpId=852241&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0,-4?] / [聴く](https://music.youtube.com/search?q=%E5%BB%BB%E5%BB%BB%E5%A5%87%E8%AD%9A)
+- [廻廻奇譚](intent://navigation?naviGrpId=852241&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0,-4?]
 - [LOST IN PARADISE](intent://navigation?naviGrpId=852242&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / [聴く](https://music.youtube.com/search?q=LOST%20IN%20PARADISE)
 - [青のすみか](intent://navigation?naviGrpId=976111&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 - [SPECIALZ](intent://navigation?naviGrpId=987000&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
@@ -1136,14 +1142,14 @@ title: JOY
 - [AIZO](intent://navigation?naviGrpId=1149866&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 - [よあけのうた](intent://navigation?naviGrpId=1159784&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 
-<a id="song-heading-617"></a>
+<a id="song-heading-618"></a>
 **チェンソーマン** / [検索](https://www.joysound.com/web/search/cross?keyword=チェンソーマン)
 
 - [KICK BACK](intent://navigation?naviGrpId=947657&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 - [IRIS OUT](intent://navigation?naviGrpId=1122881&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOY･DAM Ai
 - [JANE DOE](intent://navigation?naviGrpId=1130949&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 
-<a id="song-heading-621"></a>
+<a id="song-heading-622"></a>
 **ちいかわ** / [検索](https://www.joysound.com/web/search/cross?keyword=ちいかわ)
 
 - [ひとりごつ](intent://navigation?naviGrpId=932173&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 歌詞むずい
@@ -1153,7 +1159,7 @@ title: JOY
 - [今日の日はさようなら](intent://navigation?naviGrpId=1143&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
 - [机さする](intent://navigation?naviGrpId=1197667&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6]
 
-<a id="song-heading-628"></a>
+<a id="song-heading-629"></a>
 **ジブリ** / [検索](https://www.joysound.com/web/search/cross?keyword=ジブリ)
 
 - [君をのせて](intent://navigation?naviGrpId=5409&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
@@ -1161,7 +1167,7 @@ title: JOY
 - [ルージュの伝言](intent://navigation?naviGrpId=947&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2?] / サビ知らない
 - [やさしさに包まれたなら](intent://navigation?naviGrpId=7754&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 
-<a id="song-heading-633"></a>
+<a id="song-heading-634"></a>
 **ディズニー** / [検索](https://www.joysound.com/web/search/cross?keyword=ディズニー) / 映像DAMのみ
 
 - [Let It Go～ありのままで～](intent://navigation?naviGrpId=405267&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 映像DAMあり
@@ -1169,7 +1175,7 @@ title: JOY
 - [A Whole New World](intent://navigation?naviGrpId=158022&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / [聴く](https://music.youtube.com/search?q=A%20Whole%20New%20World)
 - [ホール・ニュー・ワールド](intent://navigation?naviGrpId=22760&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像DAMあり / [聴く](https://music.youtube.com/search?q=%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89)
 
-<a id="song-heading-638"></a>
+<a id="song-heading-639"></a>
 **平成** / [検索](https://www.joysound.com/web/search/cross?keyword=平成)
 
 - [ヒャダインのカカカタ☆カタオモイ-C](intent://navigation?naviGrpId=167286&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / ゆーいち
@@ -1181,11 +1187,11 @@ title: JOY
 - [Daydream cafe](intent://navigation?naviGrpId=406039&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6]
 - [Sparkling Daydream](intent://navigation?naviGrpId=244140&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+4]
 
-<a id="song-heading-647"></a>
+<a id="song-heading-648"></a>
 ## オタク
  / [検索](https://www.joysound.com/web/search/cross?keyword=オタク) / [#目次](#目次)
 
-<a id="song-heading-648"></a>
+<a id="song-heading-649"></a>
 **V** / [検索](https://www.joysound.com/web/search/cross?keyword=V)
 
 - [ビビデバ](intent://navigation?naviGrpId=1031314&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / サビ以外キー変えむずい
@@ -1194,7 +1200,7 @@ title: JOY
 - [人ってただの筒じゃないですか](intent://navigation?naviGrpId=1079682&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5]
 - [シル・ヴ・プレジデント](intent://navigation?naviGrpId=873843&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+3] / 映像両方
 
-<a id="song-heading-654"></a>
+<a id="song-heading-655"></a>
 **宝鐘マリン** / [検索](https://www.joysound.com/web/search/cross?keyword=宝鐘マリン)
 
 - [Ahoy!! 我ら宝鐘海賊団☆](intent://navigation?naviGrpId=852972&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像なし
@@ -1207,7 +1213,7 @@ title: JOY
 - [幽霊船戦](intent://navigation?naviGrpId=1053893&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 映像両方
 - [パイパイ仮面でどうかしらん?](intent://navigation?naviGrpId=1062615&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
 
-<a id="song-heading-664"></a>
+<a id="song-heading-665"></a>
 **しぐれうい** / [検索](https://www.joysound.com/web/search/cross?keyword=しぐれうい)
 
 - [粛聖!! ロリ神レクイエム☆](intent://navigation?naviGrpId=928423&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+4] / 映像両方
@@ -1215,7 +1221,7 @@ title: JOY
 - [ういこうせん](intent://navigation?naviGrpId=1056414&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 - [お返事まだカナ？おじさん構文！](intent://navigation?naviGrpId=1115375&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ
 
-<a id="song-heading-669"></a>
+<a id="song-heading-670"></a>
 **ボカロ** / [検索](https://www.joysound.com/web/search/cross?keyword=ボカロ)
 
 - [ラグトレイン](intent://navigation?naviGrpId=849126&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
@@ -1224,8 +1230,9 @@ title: JOY
 - [ダダダダ天使](intent://navigation?naviGrpId=705250&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+3,+4?] / 映像DAMのみ
 - [目撃！テト31世](intent://navigation?naviGrpId=1151390&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像JOYのみ
 - [テトリス](intent://navigation?naviGrpId=1075484&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [(+2?)] / 映像両方 / [聴く](https://music.youtube.com/search?q=%E3%83%86%E3%83%88%E3%83%AA%E3%82%B9)
+- [強風オールバック](intent://navigation?naviGrpId=972239&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E5%BC%B7%E9%A2%A8%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF)
 
-<a id="song-heading-676"></a>
+<a id="song-heading-678"></a>
 ## ニコニコ
  / [検索](https://www.joysound.com/web/search/cross?keyword=ニコニコ) / [#目次](#目次)
 - [冬の花](intent://navigation?naviGrpId=737765&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4] / 映像両方
@@ -1239,11 +1246,11 @@ title: JOY
 - [種のうた](intent://navigation?naviGrpId=21295&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4]
 - [レッツゴー!陰陽師](intent://navigation?naviGrpId=104447&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E3%83%AC%E3%83%83%E3%83%84%E3%82%B4%E3%83%BC%21%E9%99%B0%E9%99%BD%E5%B8%AB)
 
-<a id="song-heading-687"></a>
+<a id="song-heading-689"></a>
 ## アーティスト
  / [検索](https://www.joysound.com/web/search/cross?keyword=アーティスト) / [#目次](#目次)
 
-<a id="song-heading-688"></a>
+<a id="song-heading-690"></a>
 **嵐** / [検索](https://www.joysound.com/web/search/cross?keyword=嵐)
 
 - [Happiness](intent://navigation?naviGrpId=107840&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
@@ -1251,7 +1258,7 @@ title: JOY
 - [One Love](intent://navigation?naviGrpId=119311&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 - [Love so sweet](intent://navigation?naviGrpId=97159&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 
-<a id="song-heading-693"></a>
+<a id="song-heading-695"></a>
 **Mrs. GREEN APPLE** / [検索](https://www.joysound.com/web/search/cross?keyword=Mrs.%20GREEN%20APPLE)
 
 - [ライラック](intent://navigation?naviGrpId=1027580&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
@@ -1265,14 +1272,14 @@ title: JOY
 - [Magic](intent://navigation?naviGrpId=971151&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
 - [夏の影](intent://navigation?naviGrpId=1123285&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
 
-<a id="song-heading-704"></a>
+<a id="song-heading-706"></a>
 **中島メドレー** / [検索](https://www.joysound.com/web/search/cross?keyword=中島メドレー) / 曲JOYのみ
 
 - [中島みゆきヒットソングメドレー](intent://navigation?naviGrpId=415487&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 歌う
 - [中島みゆきメドレー1 ～あたいの涙が乾くまで～](intent://navigation?naviGrpId=27266&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 歌う
 - [中島みゆきメドレー2](intent://navigation?naviGrpId=86341&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 曲JOYのみ / 歌う
 
-<a id="song-heading-708"></a>
+<a id="song-heading-710"></a>
 **中島みゆき** / [検索](https://www.joysound.com/web/search/cross?keyword=中島みゆき) / 映像DAMのみ
 
 - [糸](intent://navigation?naviGrpId=7141&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
@@ -1282,25 +1289,25 @@ title: JOY
 - [空と君のあいだに](intent://navigation?naviGrpId=2394&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-5,-4?] / 映像DAMのみ / むずい
 - [ヘッドライト・テールライト](intent://navigation?naviGrpId=10826&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 
-<a id="song-heading-715"></a>
+<a id="song-heading-717"></a>
 **槇原敬之** / [検索](https://www.joysound.com/web/search/cross?keyword=槇原敬之) / 映像DAMのみ
 
 - [もう恋なんてしない](intent://navigation?naviGrpId=3656&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [原] / 映像DAMのみ
 - [どんなときも。](intent://navigation?naviGrpId=363&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [原] / 映像DAMのみ
 
-<a id="song-heading-718"></a>
+<a id="song-heading-720"></a>
 **スピッツ** / [検索](https://www.joysound.com/web/search/cross?keyword=スピッツ) / 映像DAMのみ
 
 - [ロビンソン](intent://navigation?naviGrpId=9087&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [原-1] / 映像DAMのみ
 - [空も飛べるはず](intent://navigation?naviGrpId=2035&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [原] / 映像DAMのみ
 
-<a id="song-heading-721"></a>
+<a id="song-heading-723"></a>
 **TOKIO** / [検索](https://www.joysound.com/web/search/cross?keyword=TOKIO)
 
 - [宙船](intent://navigation?naviGrpId=86621&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 - [AMBITIOUS JAPAN!](intent://navigation?naviGrpId=27849&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 
-<a id="song-heading-724"></a>
+<a id="song-heading-726"></a>
 **M!LK** / [検索](https://www.joysound.com/web/search/cross?keyword=M%21LK)
 
 - [イイじゃん](intent://navigation?naviGrpId=1086237&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
@@ -1308,24 +1315,34 @@ title: JOY
 - [爆裂愛してる](intent://navigation?naviGrpId=1150854&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0]
 - [爆裂愛しすぎて滅!](intent://navigation?naviGrpId=1217314&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 曲JOYのみ
 
-<a id="song-heading-729"></a>
+<a id="song-heading-731"></a>
 **ゴールデンボンバー** / [検索](https://www.joysound.com/web/search/cross?keyword=ゴールデンボンバー)
 
 - [女々しくて](intent://navigation?naviGrpId=152709&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3,0?] / 映像両方 / 最初長い
 - [令和](intent://navigation?naviGrpId=737015&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-6] / 映像両方
 - [死 ん だ 妻 に 似 て い る](intent://navigation?naviGrpId=421174&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
 
-<a id="song-heading-733"></a>
+<a id="song-heading-735"></a>
 **あいみょん** / [検索](https://www.joysound.com/web/search/cross?keyword=あいみょん)
 
 - [マリーゴールド](intent://navigation?naviGrpId=696651&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-3] / 映像両方
 - [君はロックを聴かない](intent://navigation?naviGrpId=637674&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / ひでふわちゃん
+- [裸の心](intent://navigation?naviGrpId=832478&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方
+- [愛を伝えたいだとか](intent://navigation?naviGrpId=616946&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方
+- [貴方解剖純愛歌 ～死ね～](intent://navigation?naviGrpId=482540&view=songDetails#Intent;scheme=xgi-js-spnavi;end)
 
-<a id="song-heading-736"></a>
+<a id="song-heading-741"></a>
+**なとり** / [検索](https://www.joysound.com/web/search/cross?keyword=なとり)
+
+- [セレナーデ](intent://navigation?naviGrpId=1146983&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方
+- [プロポーズ](intent://navigation?naviGrpId=1104387&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ
+- [Overdose](intent://navigation?naviGrpId=933159&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ / [聴く](https://music.youtube.com/search?q=Overdose)
+
+<a id="song-heading-745"></a>
 ## 一般
  / [検索](https://www.joysound.com/web/search/cross?keyword=一般) / [#目次](#目次)
 
-<a id="song-heading-737"></a>
+<a id="song-heading-746"></a>
 **往年** / [検索](https://www.joysound.com/web/search/cross?keyword=往年)
 
 - [ロマンスの神様](intent://navigation?naviGrpId=3203&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [+4] / 映像両方
@@ -1350,7 +1367,7 @@ title: JOY
 - [水平線](intent://navigation?naviGrpId=850206&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E6%B0%B4%E5%B9%B3%E7%B7%9A)
 - [蕾](intent://navigation?naviGrpId=99432&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E8%95%BE)
 
-<a id="song-heading-759"></a>
+<a id="song-heading-768"></a>
 **あいつら** / [検索](https://www.joysound.com/web/search/cross?keyword=あいつら)
 
 - [キセキ](intent://navigation?naviGrpId=117766&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-2] / 映像両方 / JOY本人映像冒頭長い
@@ -1367,7 +1384,7 @@ title: JOY
 - [森の小さなレストラン](intent://navigation?naviGrpId=968174&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / [聴く](https://music.youtube.com/search?q=%E6%A3%AE%E3%81%AE%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3)
 - [ないものねだり](intent://navigation?naviGrpId=405112&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
 
-<a id="song-heading-773"></a>
+<a id="song-heading-782"></a>
 **その他** / [検索](https://www.joysound.com/web/search/cross?keyword=その他)
 
 - [Lemon](intent://navigation?naviGrpId=669975&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方
@@ -1393,3 +1410,4 @@ title: JOY
 - [孤独のあかつき](intent://navigation?naviGrpId=253860&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [-4?] / [聴く](https://music.youtube.com/search?q=%E5%AD%A4%E7%8B%AC%E3%81%AE%E3%81%82%E3%81%8B%E3%81%A4%E3%81%8D)
 - [PERFECT HUMAN](intent://navigation?naviGrpId=562610&view=songDetails#Intent;scheme=xgi-js-spnavi;end) [0] / 映像両方 / 歌う
 - [Daydream Believer](intent://navigation?naviGrpId=12347&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像JOYのみ / [聴く](https://music.youtube.com/search?q=Daydream%20Believer)
+- [オトナブルー](intent://navigation?naviGrpId=839612&view=songDetails#Intent;scheme=xgi-js-spnavi;end) / 映像両方 / [聴く](https://music.youtube.com/search?q=%E3%82%AA%E3%83%88%E3%83%8A%E3%83%96%E3%83%AB%E3%83%BC)
