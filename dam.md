@@ -93,7 +93,6 @@ title: DAM
 - ~~中島みゆきメドレー1 ～あたいの涙が乾くまで～~~ / 曲JOYのみ / 歌う
 - ~~中島みゆきメドレー2~~ / 曲JOYのみ / 歌う
 - [ノーダウト](intent://reserve/?reqno=728129#Intent;scheme=denmoku;end) [0,-3] / 映像両方 / 多分キー変えむずい / 歌う
-- [ノンフィクション](intent://reserve/?reqno=656022#Intent;scheme=denmoku;end) [0] / 映像両方 / 歌う
 - [PERFECT HUMAN](intent://reserve/?reqno=599497#Intent;scheme=denmoku;end) [0] / 映像両方 / 歌う
 
 # DAM限定
@@ -1409,7 +1408,7 @@ title: DAM
 - [ultra soul](intent://reserve/?reqno=463781#Intent;scheme=denmoku;end) [原-3] / 映像DAM WAOのみ / [聴く](https://music.youtube.com/search?q=ultra%20soul)
 - [チャンカパーナ](intent://reserve/?reqno=629887#Intent;scheme=denmoku;end) [0,-1?] / 映像両方
 - 死ぬか生きるか / [聴く](https://music.youtube.com/search?q=%E6%AD%BB%E3%81%AC%E3%81%8B%E7%94%9F%E3%81%8D%E3%82%8B%E3%81%8B)
-- [ノンフィクション](intent://reserve/?reqno=656022#Intent;scheme=denmoku;end) [0] / 映像両方 / 歌う
+- [ノンフィクション](intent://reserve/?reqno=656022#Intent;scheme=denmoku;end) [0] / 映像両方
 - [孤独のあかつき](intent://reserve/?reqno=319622#Intent;scheme=denmoku;end) [-4?] / [聴く](https://music.youtube.com/search?q=%E5%AD%A4%E7%8B%AC%E3%81%AE%E3%81%82%E3%81%8B%E3%81%A4%E3%81%8D)
 - [PERFECT HUMAN](intent://reserve/?reqno=599497#Intent;scheme=denmoku;end) [0] / 映像両方 / 歌う
 - [Daydream Believer](intent://reserve/?reqno=119512#Intent;scheme=denmoku;end) / 映像JOYのみ / [聴く](https://music.youtube.com/search?q=Daydream%20Believer)
